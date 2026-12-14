@@ -1,14 +1,26 @@
 @charset "UTF-8";
 
+@import url('https://fonts.googleapis.com/css2?family=Passero+One&display=swap');
+
+:root {
+    --fonte01: verdana, geneva, tahoma, sans-serif;
+    --fonte02: 'Passero One', cursive;
+    --fonte03: 'sriracha', cursive;
+} 
+
+
 body {
    
     margin: 0px;
     padding: 0px;
+    font-size: 1.2em;
+   
 }
 
-html, body {
+html, body { 
     min-height: 100vh;
     background-color: darkgray;
+    font-family: var(--fonte01);
 }
 
 header {
@@ -21,10 +33,12 @@ header {
 header h1 {
     padding-top: 50px;
     font-variant: small-caps;
+    font-family: var(--fonte02);
+    font-size: 10vw;
 }
 
 header p {
-    padding-bottom: 50px;
+    padding-bottom: 2em;
 }
 
 a {
@@ -42,6 +56,12 @@ section {
     padding-bottom: 10vh;
     line-height: 2em;
     padding-left: 30px;
+    font-family: var(--fonte03);
+    font-size: 3.5vw;
+}
+
+section p {
+    padding-bottom: 2em;
 }
 
 section.normal {
@@ -53,16 +73,34 @@ section.normal {
 section.imagem {
     background-color: rgb(59, 59, 59);
     color: white;
+    box-shadow:inset 6px 6px 13px 0px rgba(0, 0, 0, 0.779);
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 section.imagem > p {
-    background-color: rgba(0, 0, 0, 0.363);
-    width: 400px;
+    background-color: rgba(0, 0, 0, 0.514);
+    display: inline-block;
+    padding: 5px;
+    text-shadow: 2px 2px 5px black;
+    
+}
+
+section.imagem#img01 {
+    background-image: url("../imagens/background001.jpg");
+    background-position: right center;
+    background-size: cover;
+}
+
+section.imagem#img02 {
+    background-image: url("../imagens/background002.jpg");
+   
+    background-position: right center;
 }
 
 footer {
     background-color: black;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 5px;
 }
